@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/uace-polymat"><img src="banner.png" width="100%" alt="uace-polymat — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/uace-polymat@main/repo-muse.svg" width="100%" alt="Муза uace-polymat: мастерская ТАТЛИН · БАШНЯ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 64 | 11 | 56 | 2026-11-28 | 4 |
+| 69 | 14 | 70 | 2026-11-30 | 4 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# uace-polymat
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/uace-polymat"><img src="banner.png" width="100%" alt="uace-polymat — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # uace-polymat
 
