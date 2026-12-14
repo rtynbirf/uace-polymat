@@ -1,0 +1,3 @@
+# CODEOWNERS тела «uace-polymat» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
